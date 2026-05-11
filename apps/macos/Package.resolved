@@ -1,5 +1,5 @@
 {
-  "originHash" : "45e1ade868f67cf9cac4811c3b8c8b7dab7cef3f932ddebac6e292fdf9d6973c",
+  "originHash" : "41b92a8a0b8bf9194a769a0ca840019f565f2d5163c76ba289bf90ba8c3657ff",
   "pins" : [
     {
       "identity" : "axorcist",
@@ -42,8 +42,8 @@
       "kind" : "remoteSourceControl",
       "location" : "https://github.com/steipete/Peekaboo.git",
       "state" : {
-        "revision" : "bb57c83935ebc27aae69a23042a9f9fe6ca8e404",
-        "version" : "3.0.0-beta4"
+        "revision" : "ef6a95fccdf20f0752e6201ad1bdc9a11748a7a6",
+        "version" : "3.1.0"
       }
     },
     {
